@@ -1,0 +1,1 @@
+BOT_TOKEN = "8329570708:AAGij2_pCgDweZcgiE0dqOCicKnm7jvTSfY"
